@@ -1,0 +1,9 @@
+pandas
+numpy
+nfl_data_py
+requests
+lxml
+matplotlib
+seaborn
+scikit-learn
+wordcloud
